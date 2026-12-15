@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#192017">
+<title>Elbrus Home — гриль-столы, очаги и купели фурако</title>
+<meta name="description" content="Мебель для террас, гриль-столы, очаги, купели и BBQ-зоны под ключ от производителя в Перми. Доставка по России и СНГ.">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preload" as="image" href="assets/forest.webp">
+<link rel="preload" as="font" href="assets/montserrat-latin-wght-normal.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="main.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.2c.2-1.1-.6-1.5-1.4-1.2L2.6 9.9c-1.3.5-1.4 1.2-.3 1.6l4.6 1.4 10.7-6.7c.5-.3 1-.1.6.3L9.4 14.4l-.3 4.7c.5 0 .8-.2 1.1-.5l2.3-2.2 4.8 3.5c.9.5 1.4.2 1.6-.8z"/></symbol>
+<symbol id="call" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M7 3H4a2 2 0 0 0-1.8 2.2A19.3 19.3 0 0 0 18.8 22a2 2 0 0 0 2.2-1.9v-3a2 2 0 0 0-1.7-2l-3.4-.9a2 2 0 0 0-1.9.5L12.6 16a15.3 15.3 0 0 1-5-5l1.5-1.5A2 2 0 0 0 9.6 8l-1-3.6A2 2 0 0 0 7 3Z"/></symbol></svg>
+<main>
+<section id="home" class="hero" aria-label="Elbrus Home">
+<div class="scenes"><img class="active" src="assets/forest.webp" fetchpriority="high" alt="Стол-камин на террасе в лесу"><img src="assets/garden.webp" alt="Купольная беседка с гриль-столом" fetchpriority="low"><img src="assets/evening.webp" alt="Гриль-стол с живым огнём на крытой террасе" fetchpriority="low"></div>
+<header>
+<a class="logo" href="#home"><img src="assets/logo.svg" alt="Elbrus Home"></a>
+<nav aria-label="Навигация"><a href="#catalog">Каталог</a><a href="#about">О бренде</a><a href="#delivery">Доставка и оплата</a><a href="#contacts">Контакты</a></nav>
+<div class="contact-links"><a class="phone" href="tel:+79587100612" aria-label="Позвонить +7 958 710-06-12"><span>+7 (958) 710-06-12</span><svg aria-hidden="true"><use href="#call"/></svg></a><a class="tg circle" href="https://t.me/elbrus_home" target="_blank" rel="noopener" aria-label="Telegram"><svg><use href="#telegram"/></svg></a>
+<button aria-label="Открыть меню" aria-controls="menu" class="burger"><i></i><i></i></button></div>
+</header>
+<div class="intro"><h1>Elbrus Home</h1><p>Уют и эстетика загородной жизни</p></div>
+<div class="hero-controls">
+<div class="progress"><span aria-live="polite">01</span><div class="track"><i></i></div>03</div>
+<a href="#catalog" class="action hero-action">Смотреть каталог</a>
+<div class="controls"><button class="circle prev" aria-label="Предыдущий кадр"></button><button class="circle next" aria-label="Следующий кадр"></button></div>
+</div>
+</section>
+<section class="featured split" id="models" aria-label="Популярные модели">
+<div class="sheet">
+<h2 class="eyebrow">Популярные модели</h2>
+<button class="show-product" aria-label="Открыть модель"><img src="assets/table.webp" alt="Гриль-стол Тибет"></button>
+<div class="sheet-info"><div aria-live="polite"><p class="kind">Гриль-стол</p><h3>Тибет</h3></div><button class="under open-model">Подробнее</button></div>
+</div>
+<div class="story panel">
+<div class="room"></div>
+<div class="story-top"><span class="eyebrow" id="series">Коллекция гриль-столов</span></div>
+<div class="pins"></div>
+<div class="controls"><button class="circle prev" aria-label="Предыдущая модель"></button><button class="circle next" aria-label="Следующая модель"></button></div>
+</div>
+</section>
+<section class="catalog" id="catalog">
+<div class="heading"><h2>Каталог</h2><button class="under" data-request="Каталог продукции">Получить каталог</button></div>
+<div class="mosaic">
+<button data-item="elbrus"><span>Гриль-очаги</span><img loading="lazy" src="assets/hearth.webp" alt=""></button>
+<button data-item="tibet"><span>Гриль-столы</span><img loading="lazy" src="assets/table.webp" alt=""></button>
+<button data-item="ladoga"><span>Купели фурако</span><img loading="lazy" src="assets/tub.webp" alt=""></button>
+<button data-item="caucasus"><span>Газовые<br>столы-камины</span><img loading="lazy" src="assets/gas.webp" alt=""></button>
+<button data-item="dome"><span>BBQ-зоны<br>под ключ</span><img loading="lazy" src="assets/pod.webp" alt=""></button>
+</div>
+<div class="extra"><button data-item="kitchen">Уличные кухни</button><button data-item="furniture">Уличная мебель</button><button data-item="ice">Ледяные ванны</button></div>
+</section>
+<section id="about" class="about split">
+<div class="main-about panel"><img src="assets/workshop.webp" loading="lazy" alt="Мастер за работой на производстве Elbrus Home">
+<h2 class="eyebrow">О бренде</h2><p class="number">2 000 м²</p><p class="caption">Собственное производство в Перми</p>
+<p class="bio">В мастерской Elbrus Home мы делаем гриль-столы, очаги и купели. Для каждого проекта подбираем размеры, цвет и отделку.</p></div>
+<div class="numbers"><div class="panel"><img loading="lazy" src="assets/coal.webp" alt=""><p class="number">2 000+</p><p class="caption">грилей изготовили</p></div><div class="panel"><img loading="lazy" src="assets/baikal.webp" alt=""><p class="number">300+</p><p class="caption">купелей фурако</p></div></div>
+</section>
+<section class="assurance" id="warranty">
+<div class="plate-shot"><img src="assets/plate.webp" loading="lazy" alt="Стальное жарочное кольцо гриль-стола «Тибет»"></div>
+<div class="assurance-copy">
+<svg class="infinite" viewBox="0 0 164 74" fill="none" aria-hidden="true"><path d="M82 37C64 16 53 5 36 5a32 32 0 1 0 0 64c17 0 28-11 46-32S111 5 128 5a32 32 0 1 1 0 64c-17 0-28-11-46-32Z" stroke="currentColor" stroke-width="3" pathLength="1"/></svg>
+<h2>Пожизненная<br>гарантия</h2>
+<p>На жарочную поверхность<br>грилей Elbrus Home</p>
+<a class="under" href="#models">Выбрать гриль</a>
+</div>
+</section>
+<section class="materials panel">
+<img loading="lazy" src="assets/gazebo.webp" alt="Зона отдыха с очагом и дровницей">
+<h2 class="eyebrow">Материалы и качество</h2>
+<div class="qualities">
+<div><h3>Натуральный камень</h3><p>Для столешниц на открытых террасах</p></div>
+<div><h3>Термоясень</h3><p>Плотная древесина для отделки купелей</p></div>
+<div><h3>Сталь COR-TEN</h3><p>Для корпусов уличных грилей</p></div>
+</div>
+<button class="action" data-request="Подбор материалов">Подобрать отделку</button>
+</section>
+<section id="delivery" class="delivery split">
+<div class="delivery-info">
+<h2>Доставка <br>и оплата</h2>
+<p>Доставляем по России и СНГ. Подберём маршрут и рассчитаем стоимость для вашего города. После отправки пришлём трек-номер.</p>
+<p>Оплатить заказ можно картой, переводом или наличными.</p>
+<button class="action dark" data-request="Расчёт доставки">Рассчитать доставку</button>
+</div>
+<div class="panel"><img src="assets/garden.webp" loading="lazy" alt="Готовая BBQ-зона у загородного дома"></div>
+</section>
+<section class="terms" id="installments">
+<div class="zero" aria-hidden="true">0<span>%</span></div>
+<div class="terms-text"><h2>Рассрочка<br>до 6 месяцев</h2>
+<p>Без процентов и первоначального взноса</p></div>
+<a class="action" href="#consult" id="term-link">Узнать условия</a>
+</section>
+<section class="faq" id="questions">
+<h2>Вопросы <br>и ответы</h2>
+<div>
+<details><summary>Можно ли изменить размер и отделку?</summary><p>Да. Подберём модель под вашу террасу или участок и согласуем размеры, материал столешницы, отделку и цвет.</p></details>
+<details><summary>Как долго изготавливают гриль-стол?</summary><p>До 30 дней. Срок зависит от модели, материала столешницы и изменений в конструкции.</p></details>
+<details><summary>Какая гарантия на жарочную поверхность?</summary><p>На жарочные поверхности наших грилей действует пожизненная гарантия.</p></details>
+<details><summary>Что входит в комплект?</summary><p>Комплектация зависит от модели. Гриль-решётку, термокрышку и другие аксессуары можно подобрать отдельно.</p></details>
+<details><summary>Как узнать стоимость доставки?</summary><p>Укажите модель и город. Логист сравнит варианты перевозки автотранспортом, по железной дороге и через транспортные компании.</p><button class="under" data-request="Расчёт доставки">Рассчитать доставку</button></details>
+</div>
+</section>
+<section class="inquiry panel" id="consult">
+<img loading="lazy" src="assets/dusk.webp" alt="Стол-камин на освещённой вечерней террасе">
+<div class="inquiry-copy"><p class="eyebrow">Индивидуальный заказ</p>
+<h2>Подберём модель<br>для вашего дома</h2>
+<p>Учтём размеры террасы, подберём материалы и рассчитаем стоимость с доставкой.</p></div>
+<form class="contact-form" aria-label="Подбор модели" autocomplete="off">
+<label>Ваше имя<input type="text" placeholder="Имя" required maxlength="80"></label>
+<label>Телефон<input type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required minlength="6" maxlength="24"></label>
+<label>Что вас интересует?<select id="topic">
+<option>Подбор модели</option><option>Гриль-стол</option><option>Гриль-очаг</option><option>Газовый камин</option><option>Купель</option><option>BBQ-зона под ключ</option><option>Мебель для террасы</option><option>Условия рассрочки</option>
+</select></label>
+<button type="button" class="action">Оставить заявку</button>
+</form>
+</section>
+</main>
+<footer id="contacts">
+<div class="footer-up"><a class="logo" href="#home"><img src="assets/logo.svg" loading="lazy" alt="Elbrus Home"></a>
+<div><h2 class="eyebrow">Контакты</h2><a href="tel:+79587100612">+7 (958) 710-06-12</a><a href="mailto:info@elbrus-grill.ru">info@elbrus-grill.ru</a></div>
+<div><p class="eyebrow">Производство</p><p>Пермь, ул. Соликамская, 319/2</p><p>Пн–Пт, 10:00–18:00</p></div>
+<div><a class="under" href="#consult">Оставить заявку</a><a class="under" href="https://t.me/elbrus_home" target="_blank" rel="noopener">Telegram</a><a class="under" href="https://vk.com/elbrus_grill" target="_blank" rel="noopener">ВКонтакте</a></div></div>
+<div class="legal"><span>© 2017–2026 ИП Ярыгин Денис Викторович</span><span>ОГРНИП 317595800063742</span><span>Не является публичной офертой</span></div>
+</footer>
+<dialog id="menu" aria-label="Меню"><button class="close" aria-label="Закрыть"></button><nav><a href="#models">Популярные модели</a><a href="#catalog">Каталог</a><a href="#about">О бренде</a><a href="#delivery">Доставка и оплата</a><a href="#questions">Вопросы и ответы</a><a href="#consult">Подбор модели</a><a href="#contacts">Контакты</a></nav><a href="tel:+79587100612">+7 (958) 710-06-12</a></dialog>
+<dialog id="modal" aria-labelledby="modal-title"><button class="close" aria-label="Закрыть"></button><div id="inner"></div></dialog>
+</body>
+</html>

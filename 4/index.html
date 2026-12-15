@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#222a30">
+<title>Elbrus Home — Отдых за городом</title>
+<meta name="description" content="Гриль-столы, уличные камины и купели для загородного дома. Собственное производство в Перми. Индивидуальные размеры, доставка по России и СНГ.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" href="assets/horizon.webp" as="image">
+<link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="horizon.css">
+<script defer src="horizon.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="heart" viewBox="0 0 24 24"><path d="M20.3 4.9a5.6 5.6 0 0 0-7.9 0L12 5.3l-.4-.4a5.6 5.6 0 0 0-7.9 7.9L12 21l8.3-8.2a5.6 5.6 0 0 0 0-7.9Z"/></symbol>
+<symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="hot" viewBox="0 0 24 24"><path d="M10 2c1 6-6 7-6 12a8 8 0 1 0 16 0q0-3-3-7l-2 4Q15 5 10 2Z"/><path d="M12 14c-4 4-3 7 0 7s4-3 0-7Z" fill="white" stroke="none"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16 16 5 5"/></symbol>
+<symbol id="tag" viewBox="0 0 24 24"><path d="M3 4h9l10 10-8 8L3 11z"/><circle cx="8" cy="8" r="1.1"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</svg>
+<main>
+<section class="hero" id="home">
+<div class="landscape"><img src="assets/horizon.webp" fetchpriority="high" alt="Вечер на террасе с камином «Тахо» у озера"></div>
+<header>
+<a href="#home" class="brand"><span class="emblem"><img src="assets/logo.svg" alt=""></span>Elbrus Home</a>
+<a class="phone" href="tel:+79587100612">+7 (958) 710-06-12</a>
+<nav><a href="#catalog">Каталог</a><a href="#ideas">Коллекции</a><a href="#about">О бренде</a><a href="#faq">Доставка</a><a href="#contacts">Контакты</a></nav>
+<button class="liked" aria-label="Избранное"><svg><use href="#heart"/></svg><span hidden></span></button>
+<button id="menu" aria-label="Открыть меню"><i></i><i></i></button>
+</header>
+<div class="hero-copy"><h1>За городом</h1><p>Гриль-столы, уличные камины и купели<br>от мастерской Elbrus Home</p></div>
+<button data-item="tahoe" class="hero-item"><span><svg><use href="#plus"/></svg></span>Камин «Тахо»<strong>106 000 ₽</strong></button>
+<div class="bar hero-bar" aria-label="Подбор изделий"></div>
+</section>
+<section id="ideas" class="frame block">
+<div class="proof"><span><svg><use href="#pin"/></svg>Сделано в Перми</span><span><svg><use href="#hot"/></svg>Более 2 000 грилей</span></div>
+<h2 class="statement">Собирайтесь вместе<br><span>у живого огня</span></h2>
+<div class="path" aria-hidden="true"><i></i><b></b><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 2v9M24 37v9M2 24h9M37 24h9"/><circle cx="24" cy="24" r="8" fill="currentColor"/></svg></div>
+<div class="stories">
+<div class="story-text"><span class="label">Коллекции</span><div aria-live="polite"><h3></h3><p></p></div><button class="black" id="collection-link">В каталог</button></div>
+<div class="gallery" aria-label="Коллекции Elbrus Home"></div></div>
+<div class="pager"><span></span><button aria-label="Предыдущая коллекция" class="prev"><svg><use href="#chevron"/></svg></button><button aria-label="Следующая коллекция" class="next"><svg><use href="#chevron"/></svg></button></div>
+</section>
+<section id="catalog" class="frame block">
+<span class="label">Каталог Elbrus Home</span>
+<div class="title-row"><h2>Выберите модель</h2><p>Изменим размеры, цвет и отделку под вашу террасу или сад.</p></div>
+<div class="bar filters" aria-label="Фильтры каталога"></div>
+<div class="result-meta" hidden><span aria-live="polite"></span><button class="reset">Сбросить фильтры</button></div>
+<div class="cards"></div>
+<button class="more light">Показать ещё</button>
+</section>
+<section class="feature" id="warranty">
+<img src="assets/surface.webp" loading="lazy" alt="Гриль с круглой жарочной поверхностью и деревянной столешницей">
+<div class="frame"><span class="label">Гарантия производителя</span>
+<h2>Пожизненная<br>гарантия</h2><p>На жарочную поверхность гриля</p>
+<a class="white" href="#consult">Подобрать гриль</a></div>
+<div class="points"></div>
+</section>
+<section id="about" class="frame block">
+<span class="label">О бренде</span>
+<div class="title-row"><h2>Мастерская<br>Elbrus Home</h2><p>В Перми мы проектируем и собираем грили, мебель и купели. Доставляем заказы по России и СНГ.</p></div>
+<div class="about-images">
+<figure><img loading="lazy" src="assets/craft.webp" alt="Сварка корпуса в мастерской"><figcaption><strong>2 000 м²</strong>Площадь производства</figcaption></figure>
+<figure><img loading="lazy" src="assets/cooking.webp" alt="Приготовление овощей на гриле"><figcaption><strong>2 000+</strong>Грилей изготовили</figcaption></figure>
+<figure><img loading="lazy" src="assets/stars.webp" alt="Горячая купель в саду вечером"><figcaption><strong>300+</strong>Купелей фурако</figcaption></figure>
+</div>
+<div class="award"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 2 3.7 9.9 10.3.3-8 6 2.7 10.1-8.7-6.1-8.7 6.1L10 18.2l-8-6 10.3-.3Z"/></svg>Лауреат национальной премии «Бренд года в России» 2025</div>
+</section>
+<section class="frame finance block" id="finance">
+<div class="payment">
+<span class="label">Рассрочка</span>
+<h2>До 6 месяцев<br>под 0%</h2>
+<p>Без процентов и первоначального взноса.</p>
+<a href="#consult" class="black">Узнать условия</a>
+</div>
+<div class="example">
+<img src="assets/forest.webp" alt="Камин Гарда на открытой террасе" loading="lazy">
+<div><button data-item="garda">Камин «Гарда» · 142 000 ₽ <svg><use href="#plus"/></svg></button>
+<p>Платёж в месяц</p><strong id="monthly" aria-live="polite"></strong>
+<div class="months"><button data-months="3">3 месяца</button><button data-months="6" aria-pressed="true">6 месяцев</button></div></div>
+</div>
+</section>
+<section id="faq" class="frame block">
+<div><span class="label">Покупка</span><h2>Доставка <br>и оплата</h2></div>
+<div class="answers">
+<details open><summary>Как вы доставляете заказы?</summary><p>Доставляем по России и СНГ. Сравним стоимость перевозки автомобилем, по железной дороге и через транспортные компании. После отправки пришлём трек-номер.</p></details>
+<details><summary>Сколько времени занимает изготовление?</summary><p>Изготовим гриль-стол за срок до 30 дней. Точный срок зависит от модели, материала столешницы и ваших пожеланий к конструкции.</p></details>
+<details><summary>Можно заказать по своим размерам?</summary><p>Да. Укажите размеры площадки в заявке. Подберём габариты изделия, материалы, цвет корпуса и комплектацию под ваш участок.</p></details>
+<details><summary>Как оплатить заказ?</summary><p>Принимаем оплату банковской картой, переводом или наличными. Также доступна рассрочка без процентов на срок до шести месяцев.</p></details>
+</div>
+</section>
+<section id="consult" class="consult">
+<img loading="lazy" src="assets/pines.webp" alt="Зона отдыха с камином в сосновом лесу">
+<div class="frame">
+<div><span class="label">Консультация</span><h2>Что подойдёт<br>вашему дому?</h2><p>Поможем с выбором модели и рассчитаем стоимость с доставкой в ваш город.</p></div>
+<form autocomplete="off"><h3>Обсудить проект</h3>
+<label>Что вас интересует?<select id="interest"><option>Подбор модели</option><option>Гриль-стол</option><option>Гриль-очаг</option><option>Камин</option><option>Купель</option><option>Мебель</option><option>Беседка</option><option>Уличная кухня</option><option>Рассрочка</option></select></label>
+<div><label>Имя<input type="text" placeholder="Ваше имя" maxlength="70" required></label><label>Телефон<input type="tel" placeholder="+7 (___) ___-__-__" minlength="6" maxlength="22" required></label></div>
+<label>О проекте<textarea rows="2" placeholder="Размеры, отделка, город доставки" maxlength="500"></textarea></label>
+<button type="button" class="black">Оставить заявку</button></form>
+</div></section>
+</main>
+<footer class="frame" id="contacts">
+<div class="foot"><a class="brand" href="#home"><span class="emblem"><img src="assets/logo.svg" alt=""></span>Elbrus Home</a>
+<div><a href="#catalog">Каталог</a><a href="#about">О бренде</a><a href="#faq">Доставка и оплата</a></div>
+<div><span>Пермь, ул. Соликамская, 319/2</span><span>Пн–Пт, 10:00–18:00</span></div>
+<div><a href="tel:+79587100612">+7 (958) 710-06-12</a><a href="mailto:info@elbrus-grill.ru">info@elbrus-grill.ru</a><a href="https://t.me/elbrus_home" target="_blank" rel="noopener">Telegram</a></div></div>
+<div class="legal"><span>© 2017–2026 ИП Ярыгин Денис Викторович</span><span>ОГРНИП 317595800063742</span><span>Не является публичной офертой</span></div>
+</footer>
+<dialog aria-labelledby="dialog-title"><button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button><div class="inside"></div></dialog>
+</body></html>

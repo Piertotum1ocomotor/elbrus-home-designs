@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f0e5d8">
+<title>Elbrus Home — Грили, очаги и купели для загородного дома</title>
+<meta name="description" content="Выберите гриль-стол, газовый камин, купель или мебель для террасы. Собственное производство Elbrus Home в Перми. Доставка по России и СНГ.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/nepal.webp" as="image">
+<link rel="preload" href="assets/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="store.js" defer></script>
+</head>
+<body>
+<svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.3" cy="10.3" r="7.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M2 3.5h2.3c.65 0 .87.34 1.02.9L8 16h11l2.5-9.25H6"/><circle cx="9" cy="20" r="1.1"/><circle cx="18" cy="20" r="1.1"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+<symbol id="ring" viewBox="0 0 100 100">
+<g fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round">
+<path d="M51 3C76 1 96 22 97 48S81 91 56 96 5 86 3 57Q1 31 18 16C29 6 41 6 51 3Z"/>
+<path d="M50 11C69 7 89 24 89 47 90 68 80 82 56 88 35 94 13 80 11 59 8 39 17 23 30 17Q37 14 50 11Z"/>
+<path d="M51 19C69 17 83 30 81 50S72 76 52 81C29 85 20 70 19 55Q17 34 33 25L51 19Z"/>
+<path d="M53 27Q76 26 73 51C72 62 66 70 52 73S27 69 27 53C26 41 34 33 42 31L53 27Z"/>
+<path d="M51 35C61 32 68 39 65 52Q63 65 48 65C34 66 31 46 42 40Z"/>
+<path d="M51 43C60 41 59 54 53 57S42 55 43 50C43 46 47 45 51 43Z"/>
+</g></symbol>
+</svg>
+<div class="page" id="top">
+<header class="wrap">
+<a class="logo" href="#top" aria-label="Elbrus Home"><svg><use href="#ring"/></svg>Elbrus Home</a>
+<nav aria-label="Меню сайта">
+<a href="#catalog">Каталог</a><a href="#collection">Коллекция</a><a href="#workshop">О бренде</a><button data-info="shipping">Доставка</button><a href="#contacts">Контакты</a>
+</nav>
+<div class="toolbar">
+<button class="find" data-open="search" aria-label="Открыть поиск"><span>Поиск</span><svg><use href="#search"/></svg></button>
+<button class="basket" data-open="cart" aria-label="Корзина"><svg><use href="#cart"/></svg><span hidden id="count"></span></button>
+<button class="menu" data-open="menu" aria-label="Меню"><svg><use href="#menu"/></svg></button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="lead">
+<h1>Уют и эстетика<br>загородной жизни</h1>
+<p>Гриль-столы, очаги и купели <br>от производителя</p>
+<a href="#catalog" class="cta">Каталог</a>
+</div>
+<button class="hero-art" data-product="stone" aria-label="Стол-камин Непал, подробнее">
+<svg viewBox="0 0 640 500" role="img" aria-label="Круглый стол-камин Непал среди кресел на террасе">
+<defs><clipPath id="shape"><path d="M345 6C448 -4 547 26 593 98C657 198 631 335 547 415C486 473 392 492 287 495C184 498 85 472 38 389C-15 296 2 190 91 112C155 55 240 16 345 6Z"/></clipPath></defs>
+<g clip-path="url(#shape)">
+<image href="assets/nepal.webp" preserveAspectRatio="xMidYMid slice" x="-22" y="-25" width="684" height="532" class="hearth-photo"/>
+<g class="outlines" fill="none" stroke="#fffefb" stroke-width="4.2" stroke-linecap="round">
+<path pathLength="1" d="M339 32C442 17 534 55 570 114C618 192 601 319 522 395C466 448 365 469 283 468C189 468 102 446 62 370C23 298 30 209 108 135C167 79 250 45 339 32Z"/>
+<path pathLength="1" d="M335 64C427 47 507 84 540 143C581 215 551 319 490 376C441 422 356 437 277 435C201 434 126 418 94 353C59 284 81 213 136 159C182 113 257 80 335 64Z"/>
+</g></g>
+</svg>
+</button>
+</section>
+<section class="wrap catalog" id="catalog" aria-label="Каталог">
+<div class="tabs" role="group" aria-label="Разделы каталога"></div>
+<div id="items" class="grid" aria-live="polite"></div>
+</section>
+<div class="tape" aria-hidden="true"></div>
+<section class="wrap collection" id="collection">
+<h2>Коллекция для террасы</h2>
+<div class="feature">
+<div id="feature-image"></div>
+<div class="hotspots"></div>
+<button id="feature-card" class="tag"></button>
+<button class="previous step" aria-label="Предыдущее фото"><svg><use href="#next"/></svg></button>
+<button class="following step" aria-label="Следующее фото"><svg><use href="#next"/></svg></button>
+<div class="dots"></div>
+</div>
+<div class="pair">
+<button class="pair-big" data-product="baikal"><img loading="lazy" src="assets/spa.webp" alt="Деревянная купель у сада"><span class="tag" id="spa-tag"></span></button>
+<button class="pair-small" data-product="chair"><span class="stage"><img loading="lazy" src="assets/chair.webp" alt="Кресло из термоясеня"></span><span class="caption" id="chair-tag"></span></button>
+</div>
+</section>
+<section class="wrap plan" id="payments">
+<div class="plan-copy">
+<h2>Рассрочка<br>без процентов</h2>
+<p>До 6 месяцев без первоначального взноса</p>
+<div class="plan-tabs" role="group" aria-label="Примеры расчёта рассрочки">
+<button data-example="elbrus" aria-pressed="true">Эльбрус</button><button data-example="ladoga" aria-pressed="false">Ладога</button><button data-example="gent" aria-pressed="false">Джентльмены</button>
+</div>
+<div class="estimate" aria-live="polite"><p class="monthly"></p><p class="full-price"></p></div>
+<a href="#advice" class="finance-link">Обсудить рассрочку</a>
+</div>
+<button class="sample" data-product="elbrus" aria-label="Подробнее о модели">
+<svg aria-hidden="true"><use href="#ring"/></svg>
+<img loading="lazy" src="assets/elbrus.webp" alt="Гриль-очаг Эльбрус">
+</button>
+</section>
+<section class="wrap places" id="places">
+<h2>По зонам отдыха</h2>
+<div class="grid" id="places-grid"></div>
+</section>
+<section class="wrap maker" id="workshop">
+<h2>За что выбирают Elbrus Home</h2>
+<div class="craft">
+<div class="making">
+<img loading="lazy" src="assets/studio.webp" alt="Мастер изготавливает корпус гриля">
+<div><h3>Своё производство<br>в Перми</h3><p>В мастерской площадью 2 000 м² изготавливаем грили и купели по вашим размерам.</p></div>
+<div class="craft-stats"><p><b>2 000+</b>грилей</p><p><b>300+</b>купелей фурако</p></div>
+</div>
+<div class="promise">
+<div><h3>Пожизненная гарантия</h3><p>На жарочную поверхность наших грилей</p></div>
+<img src="assets/sear.webp" loading="lazy" alt="Овощи и морепродукты на стальной жарочной поверхности">
+</div>
+<div class="medal">
+<svg viewBox="0 0 80 78" aria-hidden="true"><path d="M40 5 48 28 72 28 53 42 60 65 40 51 20 65 27 42 8 28 32 28Z"/><path d="M40 19 44 33 57 33 46 41 50 53 40 46 30 53 34 41 23 33 36 33Z"/></svg>
+<div><small>Лауреат национальной премии 2025</small><h3>«Бренд года в России»</h3></div>
+<span aria-hidden="true">2025</span>
+</div>
+</div>
+</section>
+<section class="wrap advice" id="advice">
+<div class="advice-image"><img width="888" height="888" src="assets/chairs.webp" alt="Кресла у гриль-стола в саду"></div>
+<div class="advice-inner">
+<h2>Поможем с выбором</h2>
+<p>Подберём модели для вашей террасы и рассчитаем стоимость с доставкой.</p>
+<form class="advice-form" aria-label="Запрос на подбор модели" autocomplete="off">
+<fieldset><legend>Что вас интересует?</legend>
+<div class="interests">
+<label><input type="checkbox" value="Грили"><span>Грили</span></label>
+<label><input type="checkbox" value="Камины"><span>Камины</span></label>
+<label><input type="checkbox" value="Купели"><span>Купели</span></label>
+<label><input type="checkbox" value="Мебель"><span>Мебель</span></label>
+<label><input type="checkbox" value="Беседки"><span>Беседки</span></label>
+<label><input type="checkbox" value="Рассрочка"><span>Рассрочка</span></label>
+</div>
+</fieldset>
+<div class="client-fields">
+<label>Ваше имя<input type="text" placeholder="Имя" required maxlength="80"></label>
+<label>Телефон<input type="tel" placeholder="+7 (___) ___-__-__" inputmode="tel" minlength="6" maxlength="24" required></label>
+</div>
+<button type="button" class="solid">Оставить заявку</button>
+</form>
+</div>
+</section>
+</main>
+<footer id="contacts">
+<svg aria-hidden="true" class="endgrain"><use href="#ring"/></svg>
+<div class="wrap feet">
+<div><a class="logo" href="#top" aria-label="Elbrus Home"><svg><use href="#ring"/></svg>Elbrus Home</a><p>Собственное производство<br>в Перми</p></div>
+<div><h3>Покупателям</h3><button data-info="company">О бренде</button><button data-info="shipping">Доставка и оплата</button><button data-info="custom">Изготовление на заказ</button><a href="#advice">Подбор модели</a></div>
+<div><h3>Контакты</h3><a href="tel:+79587100612">+7 (958) 710-06-12</a><a href="mailto:info@elbrus-grill.ru">info@elbrus-grill.ru</a><a href="https://t.me/elbrus_home" target="_blank" rel="noopener">Telegram</a></div>
+<div><h3>Производство</h3><p>Пермь, Соликамская, 319/2</p><p>Пн–Пт, 10:00–18:00</p></div>
+</div>
+<div class="wrap legal"><span>© 2017–2026 ИП Ярыгин Денис Викторович</span><span>ОГРНИП 317595800063742</span><span>Не является публичной офертой</span></div>
+</footer>
+</div>
+<dialog aria-labelledby="dialog-title"><button class="dismiss" aria-label="Закрыть"><svg><use href="#close"/></svg></button><div id="content"></div></dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>

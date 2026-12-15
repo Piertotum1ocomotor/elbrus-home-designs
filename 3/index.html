@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f5f1">
+<title>Elbrus Home — Мастерская грилей и купелей</title>
+<meta name="description" content="Гриль-столы, очаги и купели фурако от производителя в Перми. Изготовление по вашим размерам. Доставка по России и СНГ.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preload" as="font" crossorigin href="assets/cyrillic.woff2" type="font/woff2">
+<link rel="preload" as="font" crossorigin href="assets/latin.woff2" type="font/woff2">
+<link rel="preload" as="image" href="assets/himalaya.webp">
+<link rel="stylesheet" href="atelier.css">
+<script src="atelier.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1.2 14H2.8zM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+</svg>
+<main>
+<section class="shell cover" id="home" aria-label="Мастерская Elbrus Home">
+<header>
+<button aria-label="Открыть меню" class="hamburger" data-view="menu"><i></i><i></i><i></i></button>
+<nav aria-label="Навигация"><button data-view="catalog">Каталог</button><a href="#projects">Проекты</a><a href="#studio">О нас</a></nav>
+<a class="brand" href="#home">elbrus<span>home</span></a>
+</header>
+<div class="wood"><img src="assets/walnut.webp" alt=""></div>
+<div class="headline">
+<h1>Гриль-столы.<br>Очаги. Купели.</h1>
+<p>Изготавливаем в Перми по вашим размерам.<br>Доставляем по России и СНГ.</p>
+<a class="pill dark" href="#request">Подобрать модель</a>
+</div>
+<button class="object" data-model="himalaya" aria-label="Открыть гриль-стол Гималаи">
+<img fetchpriority="high" src="assets/himalaya.webp" alt="Гриль-стол Гималаи с гранитной столешницей и дровницей">
+</button>
+<button class="wood-label" data-model="himalaya"><span>Гриль-стол «Гималаи»</span><strong>468 500 ₽</strong><svg><use href="#plus"/></svg></button>
+<div class="quick"><div class="preview-strip"></div><button class="pill outline" data-view="catalog">Весь каталог</button></div>
+</section>
+<section class="shell studio" id="studio">
+<h2>Мастерская <b>Elbrus Home.</b></h2>
+<div class="layout">
+<p class="introduction">Мы делаем грили, мебель и купели для загородных домов. Подбираем размер, цвет и отделку каждого изделия под вашу террасу или сад.</p>
+<div class="fact"><span>Площадь<br>мастерской</span><b>2 000 <small>м²</small></b></div>
+<div class="fact"><span>Грилей<br>изготовили</span><b>2 000+</b></div>
+<div class="wide crop"><img src="assets/house.webp" alt="Терраса со столом-камином «Синай»" loading="lazy"></div>
+<div class="fact"><span>Купелей<br>фурако</span><b>300+</b></div>
+<div class="award crop"><img src="assets/detail.webp" alt="" loading="lazy"><span>Лауреат национальной премии<br>«Бренд года в России»</span><b>2025</b></div>
+</div>
+</section>
+<section class="craft night" id="materials">
+<div class="shell">
+<h2>Внимание к <b>деталям.</b></h2>
+<div class="craft-grid">
+<div class="portrait crop"><img src="assets/ash.webp" loading="lazy" alt="Обшивка купели из термоясеня"></div>
+<div class="craft-copy" aria-live="polite">
+<h3>Термоясень</h3>
+<p>Плотная древесина для отделки купелей и гриль-столов. На обшивке остаётся меньше вмятин и случайных царапин.</p>
+</div>
+<div class="textures" role="group" aria-label="Выберите материал"></div>
+<a class="pill outline" href="#request">Подобрать отделку</a>
+</div>
+</div>
+</section>
+<section class="shell lifetime" id="warranty">
+<h2><img src="assets/kindling.webp" loading="lazy" alt=""> <span>Пожизненная</span> гарантия на жарочную поверхность <img loading="lazy" src="assets/cook.webp" alt=""><img loading="lazy" src="assets/coals.webp" alt=""> гриля.</h2>
+</section>
+<section class="shell portfolio" id="projects">
+<div class="section-title"><h2>Загородные <b>проекты.</b></h2>
+<div class="arrows"><button class="previous" aria-label="Предыдущий проект"><svg><use href="#right"/></svg></button><button class="next" aria-label="Следующий проект"><svg><use href="#right"/></svg></button></div></div>
+<div class="project"><div class="project-img"></div><div class="labels"></div></div>
+<div class="project-details">
+<div aria-live="polite"><h3></h3><p></p></div>
+<button class="pill outline" id="open-project">О проекте</button></div>
+</section>
+<section class="shell choices" id="models">
+<div class="section-title"><h2>Изделия <b>мастерской.</b></h2><button class="underline" data-view="catalog">Весь каталог</button></div>
+<div id="collection"></div>
+</section>
+<section class="payment night" id="payment"><div class="shell">
+<div class="percent">0<span>%</span></div>
+<div><h2>Рассрочка<br><b>до 6 месяцев.</b></h2><p>Без процентов и первоначального взноса.</p></div>
+<a class="pill outline" href="#request" id="install">Узнать условия</a>
+</div></section>
+<section class="shell logistics" id="delivery">
+<h2>От мастерской<br><b>до вашего дома.</b></h2>
+<div class="questions">
+<details open><summary>Размеры и комплектация</summary><p>Выберите готовую модель или закажите изделие по своим размерам. Подберём материал столешницы, цвет корпуса и аксессуары.</p></details>
+<details><summary>Сроки изготовления</summary><p>Гриль-стол изготовим за срок до 30 дней. Он зависит от материала столешницы, модели и изменений в конструкции.</p></details>
+<details><summary>Способы оплаты</summary><p>Заказ можно оплатить банковской картой, переводом или наличными. Доступна рассрочка до 6 месяцев без процентов и первого взноса.</p></details>
+<details><summary>Доставка по России и СНГ</summary><p>Сравним стоимость доставки автомобилем, по железной дороге и через транспортные компании. После отправки пришлём трек-номер.</p></details>
+</div>
+</section>
+<section class="shell inquiry" id="request">
+<div class="crop"><img src="assets/woodfire.webp" alt="Приготовление ужина на открытом огне" loading="lazy"></div>
+<div class="brief">
+<h2>Обсудим <b>проект?</b></h2>
+<p>Подберём модель под ваш участок и рассчитаем стоимость с доставкой.</p>
+<form autocomplete="off" aria-label="Заявка на подбор модели">
+<label>Что вас интересует?<select id="interest">
+<option>Подбор модели</option><option>Гриль-стол</option><option>Гриль-очаг</option><option>Стол-камин</option><option>Купель</option><option>BBQ-зона</option><option>Уличная мебель</option><option>Подбор отделки</option><option>Рассрочка</option>
+</select></label>
+<label>Ваше имя<input type="text" placeholder="Имя" maxlength="80" required></label>
+<label>Телефон<input type="tel" placeholder="+7 (___) ___-__-__" minlength="6" maxlength="24" required></label>
+<label class="note">О проекте<textarea rows="2" placeholder="Размеры, материалы или город доставки" maxlength="500"></textarea></label>
+<button type="button" class="pill dark">Оставить заявку</button>
+</form>
+</div>
+</section>
+</main>
+<footer id="contacts" class="night">
+<div class="shell">
+<div class="foot-grid">
+<a class="brand" href="#home">elbrus<span>home</span></a>
+<div><button data-view="catalog">Каталог</button><a href="#projects">Проекты</a><a href="#materials">Материалы</a><a href="#delivery">Доставка и оплата</a></div>
+<div><p>Пермь, ул. Соликамская, 319/2</p><p>Пн–Пт, 10:00–18:00</p></div>
+<div><a href="tel:+79587100612">+7 (958) 710-06-12</a><a href="mailto:info@elbrus-grill.ru">info@elbrus-grill.ru</a><a href="https://t.me/elbrus_home" target="_blank" rel="noopener">Telegram</a></div>
+</div>
+<div class="fine"><span>© 2017–2026 ИП Ярыгин Денис Викторович</span><span>ОГРНИП 317595800063742</span><span>Не является публичной офертой</span></div>
+</div></footer>
+<dialog aria-labelledby="panel-heading"><button class="dismiss" aria-label="Закрыть"><svg><use href="#plus"/></svg></button><div id="inside"></div></dialog>
+</body></html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#191a1b">
+<link rel="icon" href="4/assets/icon.svg">
+<title>Elbrus Home • Главная</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:white;height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;font:14px Arial,sans-serif}
+nav{background:#191a1b;display:grid;grid-template-columns:1fr auto 1fr;justify-items:center;align-items:center;padding:4px clamp(12px,2.7vw,46px);gap:12px;flex:none}
+strong{justify-self:start;letter-spacing:-.045em;font-size:16px}
+nav div{display:flex;align-items:center;gap:6px}
+a,button{display:flex;justify-content:center;align-items:center;color:#cbcdcf;text-decoration:none;font:inherit;cursor:pointer;height:35px;min-width:44px;border-radius:6px;background:none;border:none;font-variant-numeric:tabular-nums;transition:background .2s,color .2s}
+a[aria-current]{background:#fafafa;color:#141515}
+button{justify-self:end;padding:0;min-width:34px}
+button svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.6;fill:none}
+@media(hover:hover){a:hover:not([aria-current]),button:hover{background:#ffffff20;color:white}}
+iframe{display:block;border:0;width:100%;flex:1;min-height:0}
+.hide nav{display:block;padding:0}
+.hide nav div,.hide strong{display:none}
+.hide button{position:fixed;top:6px;right:6px;background:#151617ba;color:white;z-index:2;min-width:30px;height:30px}
+.hide svg{transform:rotate(180deg)}
+@media(max-width:730px){nav{grid-template-columns:1fr auto;gap:4px;padding:4px 6px}nav div{width:100%;justify-content:space-evenly;gap:2px}a{min-width:0;flex:1;height:36px}strong{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Варианты главной страницы"><strong>Elbrus Home</strong><div></div><button type="button" aria-label="Свернуть переключатель" title="Свернуть переключатель"><svg viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></svg></button></nav>
+<iframe title="Elbrus Home"></iframe>
+<script>
+const nav=document.querySelector('nav div'),toggle=document.querySelector('button')
+for(let i=1;i<=7;i++){
+ const a=document.createElement('a')
+ a.href='#'+i;a.textContent='0'+i;a.setAttribute('aria-label','Вариант '+i)
+ nav.append(a)
+}
+function show(){
+ const n=/^#[1-7]$/.test(location.hash)?Number(location.hash[1]):1
+ for(const a of nav.children)a.hash==='#'+n?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')
+ const page=document.createElement('iframe')
+ page.src=n+'/index.html';page.title=document.title='Elbrus Home · Вариант '+n
+ document.querySelector('iframe').replaceWith(page)
+}
+toggle.onclick=()=>{
+ const hidden=document.body.classList.toggle('hide')
+ toggle.title=(hidden?'Показать':'Свернуть')+' переключатель'
+ toggle.setAttribute('aria-label',toggle.title)
+}
+window.addEventListener('hashchange',show)
+show()
+</script></body></html>
